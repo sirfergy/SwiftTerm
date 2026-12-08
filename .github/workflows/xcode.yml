@@ -97,7 +97,7 @@ jobs:
 
   linux-headless:
 
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, linux-vm, ubuntu24]
     container: swift:6.2-jammy
 
     steps:
